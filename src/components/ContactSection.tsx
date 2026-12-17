@@ -17,7 +17,7 @@ function ContactSection({ mode }: ContactSectionProps) {
         </header>
         <div className="section-template__body">
           <p>
-            I exist in many places on the internet. The following is a short snippet of places where you can contact or see me.
+            I exist in a couple places on the internet.
           </p>
           <ul>
             <li>
@@ -39,11 +39,11 @@ function ContactSection({ mode }: ContactSectionProps) {
             <li>
               GitHub:{" "}
               <a
-                href="https://github.com/endqrmqn"
+                href="https://github.com/adisjha"
                 target="_blank"
                 rel="noreferrer"
               >
-                https://github.com/endqrmqn
+                https://github.com/adisjha
               </a>
             </li>
             <li>
